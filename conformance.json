@@ -1,7 +1,6 @@
 {
   "schema": 1,
   "id": "monkeycode",
-  "kind": "channel",
   "model": "monkeycode/basic/glm-5.3-flash",
   "live_model": "monkeycode/basic/glm-5.3-flash",
   "auth": {
