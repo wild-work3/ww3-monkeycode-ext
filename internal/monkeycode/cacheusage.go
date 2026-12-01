@@ -88,6 +88,7 @@ func (s *responsesStreamReader) cacheDetails() map[string]any {
 	}
 	return d
 }
+
 // cachedOf 取缓存命中与写入（Anthropic 标准字段优先）。
 //
 // Anthropic 族的命中在 `cache_read_input_tokens`、写入在 `cache_creation_input_tokens`；
