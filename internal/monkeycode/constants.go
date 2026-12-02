@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/monkeycode-ext/internal/protocol/meta"
+	"github.com/wild-work3/ww3-protocol/meta"
 )
 
 const (

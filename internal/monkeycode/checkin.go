@@ -50,7 +50,7 @@ import (
 	"net/http"
 	"strings"
 
-	"wild-work3/monkeycode-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // CheckinStatus 是签到结果的结构化状态（对齐旧版 provider.CheckinStatus）。

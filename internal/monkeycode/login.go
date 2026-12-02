@@ -30,8 +30,8 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/monkeycode-ext/internal/protocol/authflow"
-	"wild-work3/monkeycode-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/authflow"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 const (

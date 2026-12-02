@@ -20,8 +20,8 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/monkeycode-ext/internal/protocol/errkind"
-	"wild-work3/monkeycode-ext/internal/protocol/meta"
+	"github.com/wild-work3/ww3-protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/meta"
 )
 
 // DefaultIdleTimeout 是流式响应的空闲上限（实测正常请求 8~40s 完成）。

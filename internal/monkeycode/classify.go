@@ -8,7 +8,7 @@ import (
 	"net"
 	"strings"
 
-	"wild-work3/monkeycode-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // Error 是渠道内部的分类错误（与 raccoon-ext 的 rx.Error 同形）。
