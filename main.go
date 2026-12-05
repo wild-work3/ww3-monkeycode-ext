@@ -310,16 +310,16 @@ func runModels(cfg map[string]any) {
 }
 
 func runCheckin(cfg map[string]any) {
-	r, err := spawnInvoke("accounts.checkin", map[string]any{"config": cfg})
+	r, err := spawnInvoke("rewards.claim", map[string]any{"config": cfg})
 	if err != nil {
-		fail("accounts.checkin 失败: %v", err)
+		fail("rewards.claim 失败: %v", err)
 	}
 	fmt.Fprintln(os.Stderr, cli.RedactJSON(r))
 }
 
 func runPing(cfg map[string]any) {
 	probes := []string{"config.schema", "auth.methods", "accounts.list", "credits.get",
-		"accounts.resource_detail", "accounts.refresh", "accounts.checkin", "stats.get"}
+		"accounts.resource_detail", "accounts.refresh", "rewards.claim", "stats.get"}
 	for _, m := range probes {
 		r, err := spawnInvoke(m, map[string]any{"config": cfg})
 		if err != nil {
